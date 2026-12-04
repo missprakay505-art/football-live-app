@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130f">
+  <title>FOOTBALL LIVE | ผลบอลสด</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-ball">⚽</span><span>FOOTBALL <b>LIVE</b></span></a>
+    <div class="top-right"><span class="live-dot"></span><span>LIVE CENTER</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR WORLD FOOTBALL CENTER</p>
+        <h1>ผลบอลสด <span>ทั่วโลก</span></h1>
+        <p class="sub">ติดตามสกอร์และสถานะการแข่งขันจากลีกต่าง ๆ ในหน้าเดียว</p>
+      </div>
+      <div class="hero-ball">⚽</div>
+    </section>
+
+    <section class="toolbar">
+      <div class="tabs">
+        <button class="tab active" data-filter="all">ทั้งหมด <span id="allCount">0</span></button>
+        <button class="tab" data-filter="live">กำลังแข่ง <span id="liveCount">0</span></button>
+      </div>
+      <div class="tools">
+        <input id="search" type="search" placeholder="ค้นหาทีมหรือลีก..." aria-label="ค้นหาทีมหรือลีก">
+        <button id="refresh" class="refresh">↻ <span>อัปเดต</span></button>
+      </div>
+    </section>
+
+    <div id="notice" class="notice">กำลังโหลดข้อมูลการแข่งขัน...</div>
+    <section id="matches" class="matches" aria-live="polite"></section>
+
+    <footer>
+      <span>FOOTBALL LIVE</span>
+      <span id="updated">ยังไม่ได้อัปเดต</span>
+      <span>ข้อมูลจาก API-Football · อาจมีความล่าช้าตามผู้ให้บริการ</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
